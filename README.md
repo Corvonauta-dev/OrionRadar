@@ -1,7 +1,7 @@
 # OrionRadar - Live Tracking System & ADS-B Simulator
 
 ## 💡 Project Motivation and Intent
-The main goal of this project is to provide a complete, visual, and self-sufficient laboratory for studying the **ADS-B** (Automatic Dependent Surveillance-Broadcast) protocol. Instead of relying on paid flight tracking APIs, this project simulates from scratch the physical behavior of transponders on aircraft and ground vehicles, creates air traffic, transmits the data via network packets, and renders everything on an interactive map.
+The main goal of this project is to provide a visual and self-sufficient laboratory for studying the **ADS-B** (Automatic Dependent Surveillance-Broadcast) protocol. Instead of relying on paid flight tracking APIs, this project simulates from scratch the physical behavior of transponders on aircraft and ground vehicles, creates air traffic, transmits the data via network packets, and renders everything on an interactive map.
 
 OrionRadar is a complete system for simulating, processing, and visualizing aeronautical telemetry data in the ADS-B format. It allows you to simulate air and ground traffic in the São Paulo region, capture and decode ADS-B messages via UDP, and display everything in a real-time web radar interface.
 
@@ -51,7 +51,7 @@ http://127.0.0.1:5000
 ## 🛠 Features and Interactivity
 - **Live Georeferenced Radar:** Aircraft (`cyan`) and Apron Vehicles (`orange`) will appear and move smoothly across the map. Their noses point to the exact direction of travel.
 - **Auto-Cleanup:** If the simulator is turned off, icons that lose signal (telemetry) for more than 15 seconds will magically disappear from the screen (drop rate).
-- **Advanced RAB Technical Data Sheets:** Clicking on any aircraft will bring up a side tab with basic data. Clicking the `Info ( i )` button will bring up a powerful Modal panel, displaying detailed data sheets mapped from ANAC, cleanly separated into tabs: `Technical Details`, `Operator(s)`, and `Owner(s)`.
+- **Advanced RAB Technical Data Sheets:** Clicking on any aircraft will bring up a side tab with basic data. Clicking the `Info ( i )` button will bring up a Modal panel, displaying detailed data sheets mapped from ANAC, cleanly separated into tabs: `Technical Details`, `Operator(s)`, and `Owner(s)`.
 - **Data Logs (Blackbox):** All processed steps are recorded in the `telemetry/` folder for future analysis and flight path auditing.
 
 ## 📡 The Magic of UDP Sockets and the ADS-B Protocol
